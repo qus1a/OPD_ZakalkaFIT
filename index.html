@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЗАКАЛКА - Фитнес приложение</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💪</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="sport-icon dumbbell">💪</div>
+        <div class="sport-icon running">🏃</div>
+        <div class="sport-icon yoga">🧘</div>
+        <div class="sport-icon nutrition">🥗</div>
+        <div class="sport-icon timer">⏱️</div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <div class="logo-text">ЗАКАЛКА</div>
+            </div>
+            <div class="logo-subtitle">Твой персональный фитнес-тренер</div>
+        </header>
+        
+        <!-- Задание 1 -->
+        <div class="canvas-container">
+            <div class="canvas-title">Задание 1 - Шаблон ценностного предложения</div>
+            
+            <div class="value-map" id="valueMap">
+                <img src="https://www.unisender.com/ru/blog/wp-content/uploads/2022/11/5-4.png" 
+                     alt="Карта ценностей" 
+                     class="value-map-image">
+                
+            </div>
+        </div>
+
+        <div class="sticker-panel" id="stickerPanel">
+            <div class="panel-title">Перетаскивайте стикеры из панели ниже на карту ценностей</div>
+            <div class="stickers-container" id="stickersContainer">
+            </div>
+        </div>
+    </div> 
+
+    <script src="script.js"></script>
+    
+    <!-- Задание 2 -->
+    <div class="container">
+        <div class="canvas-container">
+            <div class="canvas-title">Задание 2 - Бизнес модель</div>
+            
+            <div class="canvas-container" style="margin-top: 20px; padding: 20px;">
+                <div class="value-map" style="height: auto; min-height: 800px; background: white; padding: 20px; overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; border: 2px solid #667eea; font-family: 'Inter', sans-serif; font-size: 14px;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid #ddd; padding: 15px; vertical-align: top; background: #f8f9fa; width: 20%;">
+                                    <strong>Партнеры:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Сервисы доставки продуктов</strong></li>
+                                        <li><strong>Продавцы спортивного питания и спортивного инвентаря</strong> - за интеграцию и комиссию с продаж</li>
+                                        <li><strong>Платформы для аналитики</strong> - за данные о пользователях</li>
+                                        <li><strong>Рекламные агентства и партнерки</strong> - за привлечение пользователей</li>
+                                        <li><strong>Фитнес-эксперты и нутрициологи</strong> - за создание и экспертизу контента</li>
+                                    </ul>
+                                </td>
+                                <td style="border: 1px solid #ddd; padding: 15px; vertical-align: top; background: #f8f9fa; width: 20%;">
+                                    <strong>Процессы:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Разработка и поддержка</strong> мобильного приложения и алгоритма рекомендаций</li>
+                                        <li><strong>Создание и обновление</strong> библиотеки упражнений и рецептов</li>
+                                        <li><strong>Маркетинг и привлечение</strong> пользователей</li>
+                                        <li><strong>Служба поддержки</strong> и сбор обратной связи</li>
+                                    </ul>
+                                    <br>
+                                    <strong>Ключевые ресурсы:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Интеллектуальные:</strong> алгоритм подбора программ, база упражнений и рецептов</li>
+                                        <li><strong>Человеческие:</strong> команда разработчиков, фитнес-эксперты, маркетологи</li>
+                                        <li><strong>Технологические:</strong> мобильное приложение, серверы, платформы аналитики</li>
+                                    </ul>
+                                </td>
+                                <td style="border: 1px solid #ddd; padding: 15px; vertical-align: top; background: #f8f9fa; width: 20%;">
+                                    <strong>Ценностные предложения:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Персонализация:</strong> Индивидуальные планы тренировок и питания, которые подстраиваются под цели, уровень и предпочтения</li>
+                                        <li><strong>Простота и удобство:</strong> Все необходимое для фитнеса и здорового питания в одном месте с ежедневными инструкциями</li>
+                                        <li><strong>Доверие:</strong> Программы, составленные при участии экспертов, и видео с правильной техникой выполнения упражнений</li>
+                                        <li><strong>Экономия времени:</strong> Автоматическое планирование и заказ спортивных товаров "в один клик"</li>
+                                    </ul>
+                                </td>
+                                <td style="border: 1px solid #ddd; padding: 15px; vertical-align: top; background: #f8f9fa; width: 20%;">
+                                    <strong>Самообслуживание через приложение:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Основной канал</strong></li>
+                                        <li><strong>Персонализация:</strong> автоматическая подстройка планов под прогресс</li>
+                                        <li><strong>Сообщества и геймификация:</strong> вовлечение через челленджи, таблицы лидеров, возможность делиться успехами</li>
+                                        <li><strong>Техподдержка:</strong> помощь в чате приложения</li>
+                                    </ul>
+                                    <br>
+                                    <strong>Другие каналы:</strong><br>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Партнерские блоги</strong> и сайты о здоровом образе жизни</li>
+                                        <li><strong>Само приложение</strong> (виральный эффект через возможность поделиться результатом)</li>
+                                        <li><strong>Мобильные маркетплейсы</strong></li>
+                                        <li><strong>Таргетированная реклама</strong> в соцсетях</li>
+                                        <li><strong>Контекстная реклама</strong></li>
+                                    </ul>
+                                </td>
+                                <td style="border: 1px solid #ddd; padding: 15px; vertical-align: top; background: #f8f9fa; width: 20%;">
+                                    <strong>Занятые люди 20-45 лет,</strong> желающие поддерживать форму, но не имеющие времени на планирование<br><br>
+                                    <strong>Новички в фитнесе,</strong> которым нужен понятный и структурированный план<br><br>
+                                    <strong>Люди, ценящие удобство</strong> и готовые платить за сэкономленное время и персональный подход
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" style="border: 1px solid #ddd; padding: 15px; background: #e8f4f8;">
+                                    <strong>Структура издержек:</strong>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li>Зарплаты разработчиков, хостинг</li>
+                                        <li>Оплата работы экспертов</li>
+                                        <li>Маркетинг и реклама</li>
+                                    </ul>
+                                </td>
+                                <td colspan="2" style="border: 1px solid #ddd; padding: 15px; background: #e8f5e8;">
+                                    <strong>Потоки поступления доходов:</strong>
+                                    <ul style="padding-left: 20px; margin-top: 10px;">
+                                        <li><strong>Продажа курсов</strong> - основной источник дохода</li>
+                                        <li><strong>Партнерские комиссии</strong> - комиссия за переходы и покупки в магазинах спортивного инвентаря и здорового питания</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Задание 3 -->
+    <div class="container">
+        <div class="canvas-container">
+            <div class="canvas-title">Задание 3 - Таблица "Конкуренты"</div>
+            
+            <div class="competitors-table-container">
+                <table class="competitors-table">
+                    <thead>
+                        <tr>
+                            <th>Ссылка</th>
+                            <th>Разработчик</th>
+                            <th>Название</th>
+                            <th>Проблема, которую решает продукт</th>
+                            <th>Возможности, которыми обладает продукт</th>
+                            <th>Функциональные возможности</th>
+                            <th>Взаимодействие с аудиторией</th>
+                            <th>Интерфейс</th>
+                            <th>Способ оплаты услуг</th>
+                            <th>Оптимизация</th>
+                            <th>Популярность</th>
+                            <th>Кроссплатформиость</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="https://www.apple.com/apple-fitness-plus/" target="_blank">Apple Fitness+</a></td>
+                            <td>Apple</td>
+                            <td>Apple Fitness+</td>
+                            <td>Необходимость в удобных, качественных и мотивирующих тренировках, интегрированных в экосистему Apple, для пользователей с разным уровнем подготовки.</td>
+                            <td>Тысячи тренировок (йога, сила, бег, велосипед и др.) с известными тренерами, интеграция с Apple Watch для отслеживания показателей в реальном времени, персонализированные рекомендации, тренировки для нескольких пользователей на одном экране (SharePlay), музыкальные плейлисты от артистов.</td>
+                            <td>Тренировки (йога, сила, HIIT, танцы), интеграция с Apple Watch, персонализация, музыка</td>
+                            <td>Среднее (SharePlay, общие цели)</td>
+                            <td>Очень высокий, интуитивный, минималистичный</td>
+                            <td>Подписка (через App Store)</td>
+                            <td>Высокая, идеально для экосистемы Apple</td>
+                            <td>Очень высокая (глобально, среди пользователей Apple)</td>
+                            <td>Низкая (только устройства Apple: iPhone, Apple TV, iPad)</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://play.google.com/store/apps/details?id=fitness.online.app" target="_blank">FITNESSONLINE</a></td>
+                            <td>FITNESS ONLINE LLC</td>
+                            <td>Фитнес тренировки FITNESSONLINE в зале, дома</td>
+                            <td>Проблема поиска структурированных тренировочных программ и экспертного руководства для достижения конкретных целей (похудение, набор массы) дома или в зале.</td>
+                            <td>Обширная библиотека программ тренировок от профессиональных тренеров, видеоуроки с правильной техникой, планы питания, трекер прогресса, поддержка сообщества, занятия для разных уровней подготовки.</td>
+                            <td>Программы тренировок, видеоуроки, планы питания, трекер прогресса, сообщество</td>
+                            <td>Высокое (поддержка сообщества, обратная связь)</td>
+                            <td>Высокий, структурированный под русскоязычного пользователя</td>
+                            <td>Подписка, разовые покупки программ</td>
+                            <td>Высокая для веб и мобильных платформ</td>
+                            <td>Высокая (в РФ и СНГ)</td>
+                            <td>Высокая (iOS, Android, веб-браузер)</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://play.google.com/store/apps/details?id=com.freeletics.lite" target="_blank">Freeletics</a></td>
+                            <td>Freeletics</td>
+                            <td>Freeletics: Fitness Workouts</td>
+                            <td>Нехватка времени на тренировки и необходимость в эффективных занятиях без тренажерного зала, с использованием веса собственного тела.</td>
+                            <td>Персонализированные тренировочные планы на основе ИИ, короткие, но интенсивные тренировки (HIIT), использование веса тела, аудио- и видеоруководства, трекинг прогресса и мотивационные элементы (челленджи, награды).</td>
+                            <td>Персонализированные планы на основе ИИ, тренировки с весом тела, аудио/видео руководства</td>
+                            <td>Высокое (челленджи, награды, общий прогресс)</td>
+                            <td>Высокий, современный, мотивирующий</td>
+                            <td>Подписка (есть бесплатный базовый функционал)</td>
+                            <td>Высокая, работает на слабых устройствах</td>
+                            <td>Очень высокая (глобально)</td>
+                            <td>Средняя (iOS, Android)</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://play.google.com/store/apps/details?id=softin.my.fast.fitness" target="_blank">Фитнес и Бодибилдинг</a></td>
+                            <td>VGFIT LL</td>
+                            <td>Фитнес и Бодибилдинг</td>
+                            <td>Потребность в специализированных программах и знаниях для набора мышечной массы, силовых тренировок и бодибилдинга.</td>
+                            <td>Каталог упражнений с детальным описанием техники, возможность создания собственных тренировочных программ, дневник тренировок, калькуляторы калорий и БЖУ, статьи и советы по питанию и восстановлению.</td>
+                            <td>Каталог упражнений, создание своих программ, дневник тренировок, калькуляторы БЖУ</td>
+                            <td>Среднее (форумы, обсуждения в соцсетях)</td>
+                            <td>Умеренный, функциональный, может быть перегружен</td>
+                            <td>Часто бесплатно с рекламой/покупками внутри приложения</td>
+                            <td>Средняя, зависит от конкретного приложения</td>
+                            <td>Высокая (в нише бодибилдинга)</td>
+                            <td>Средняя (iOS, Android)</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://play.google.com/store/apps/details?id=digifit.virtuagym.client.android" target="_blank">Virtuagym</a></td>
+                            <td>Virtuagym</td>
+                            <td>Virtuagym «Фитнес»</td>
+                            <td>Комплексное решение для управления своим здоровьем: от тренировок и питания до отслеживания общих показателей.</td>
+                            <td>Большая база упражнений с видео, создание индивидуальных планов тренировок, дневник питания с сканером штрихкодов, трекер воды и шагов, интеграция с другими приложениями и wearable-устройствами, цели и мотивационные напоминания.</td>
+                            <td>Упражнения, планы тренировок, дневник питания, сканер штрихкодов, трекер воды/шагов</td>
+                            <td>Высокое (напоминания, цели, поддержка)</td>
+                            <td>Высокий, универсальный, многофункциональный</td>
+                            <td>Freemium (бесплатный базовый функционал + премиум-подписка)</td>
+                            <td>Высокая, адаптирована под разные устройства</td>
+                            <td>Высокая (глобально, среди тренеров и клубов)</td>
+                            <td>Высокая (iOS, Android, веб-браузер)</td>
+                        </tr>
+                        <tr>
+                            <td>Появится в будущем</td>
+                            <td>ООО "Закалка™"</td>
+                            <td>Zakalka.Fit - ZKL</td>
+                            <td>Фитнес-приложение для комплексного подхода к тренировкам, питанию и отслеживанию прогресса с персонализированными программами.</td>
+                            <td>Персональные программы тренировок, видео с техникой упражнений, трекер прогресса, план питания, дневник калорий, напоминания, чат с куратором, сообщество.</td>
+                            <td>Персональные программы, видео-уроки, трекер прогресса, план питания, дневник калорий</td>
+                            <td>Высокое (чат с куратором, сообщество, обратная связь)</td>
+                            <td>Высокий, интуитивный, мотивирующий</td>
+                            <td>Подписка с бесплатным пробным периодом</td>
+                            <td>Высокая, адаптирована для всех устройств</td>
+                            <td>Растущая (новая платформа)</td>
+                            <td>Высокая (iOS, Android, веб-версия)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Задание 4 -->
+    <div class="container">
+        <div class="canvas-container">
+            <div class="canvas-title">Задание 4 - Качественные и количественные показатели</div>
+            
+            <div class="competitors-table-container" style="margin-top: 20px;">
+                <table class="competitors-table">
+                    <thead>
+                        <tr>
+                            <th>Показатели</th>
+                            <th>Описание показателя (результат)</th>
+                            <th>Критерий оценки показателя</th>
+                            <th>Методы оценки показателя</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4" style="background-color: #f8f9fa; font-weight: bold; text-align: center; color: #2d3748;">
+                                Количественные показатели
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Количество активных пользователей</td>
+                            <td>Число пользователей, регулярно использующих приложение (не менее 3 раз в неделю)</td>
+                            <td>≥ 10,000 активных пользователей в месяц</td>
+                            <td>Аналитика в приложении, Google Analytics</td>
+                        </tr>
+                        <tr>
+                            <td>Процент удержания пользователей</td>
+                            <td>Доля пользователей, продолжающих использовать приложение через 30 дней после регистрации</td>
+                            <td>≥ 40% удержания на 30-й день</td>
+                            <td>Когортный анализ, метрика Retention Rate</td>
+                        </tr>
+                        <tr>
+                            <td>Средний доход на пользователя (ARPU)</td>
+                            <td>Средний доход, генерируемый одним пользователем за месяц</td>
+                            <td>≥ 300 руб. в месяц</td>
+                            <td>Финансовая отчетность, анализ платежей</td>
+                        </tr>
+                        <tr>
+                            <td>Конверсия в покупку</td>
+                            <td>Процент пользователей, совершающих покупку после бесплатного пробного периода</td>
+                            <td>≥ 15% конверсии из trial в paid</td>
+                            <td>Анализ воронки продаж, A/B тестирование</td>
+                        </tr>
+                        <tr>
+                            <td>Количество завершенных тренировок</td>
+                            <td>Общее число тренировок, выполненных пользователями за месяц</td>
+                            <td>≥ 50,000 завершенных тренировок в месяц</td>
+                            <td>Статистика в приложении, база данных</td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" style="background-color: #f8f9fa; font-weight: bold; text-align: center; color: #2d3748; margin-top: 20px;">
+                                Качественные показатели
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Удовлетворенность пользователей</td>
+                            <td>Общая удовлетворенность пользователей приложением и его функциями</td>
+                            <td>Средний рейтинг ≥ 4.5 из 5 в магазинах приложений</td>
+                            <td>Отзывы в AppStore/Google Play, NPS опросы</td>
+                        </tr>
+                        <tr>
+                            <td>Качество контента</td>
+                            <td>Полезность и актуальность тренировочных программ и рецептов</td>
+                            <td>≥ 90% положительных отзывов о качестве контента</td>
+                            <td>Опросы пользователей, анализ обратной связи</td>
+                        </tr>
+                        <tr>
+                            <td>Удобство интерфейса</td>
+                            <td>Простота навигации и использования приложения</td>
+                            <td>Средний балл ≥ 4.2 из 5 в опросах UX</td>
+                            <td>UX тестирование, heatmaps, опросы юзабилити</td>
+                        </tr>
+                        <tr>
+                            <td>Эффективность персонализации</td>
+                            <td>Точность рекомендаций тренировок и питания под цели пользователя</td>
+                            <td>≥ 85% пользователей отмечают релевантность рекомендаций</td>
+                            <td>Опросы, анализ поведения пользователей</td>
+                        </tr>
+                        <tr>
+                            <td>Качество поддержки</td>
+                            <td>Скорость и эффективность работы службы поддержки</td>
+                            <td>Среднее время ответа ≤ 2 часов, удовлетворенность ≥ 90%</td>
+                            <td>Система тикетов, опросы после обращений</td>
+                        </tr>
+                        <tr>
+                            <td>Уровень вовлеченности</td>
+                            <td>Активность пользователей в сообществе и социальных функциях</td>
+                            <td>≥ 30% пользователей участвуют в челленджах/сообществе</td>
+                            <td>Аналитика социальных взаимодействий в приложении</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Статистика -->
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">15K+</div>
+                <div class="stat-label">Довольных клиентов</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Достигают целей</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Поддержка</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">5.0</div>
+                <div class="stat-label">Рейтинг в AppStore</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
